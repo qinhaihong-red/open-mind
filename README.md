@@ -1,0 +1,2 @@
+- [Gödel's Incompleteness Theorems and Harness Engineering](./docs/godel-llm-agent-harness.md)
+- [Software Dev Driven Modes : from xDD to Vibe Coding](./docs/software-development-driven-modes-review.md)
